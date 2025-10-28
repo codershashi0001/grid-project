@@ -1,0 +1,92 @@
+/* mobile based approach */
+
+
+body{
+    margin: 16px;
+    padding: 0px;
+   
+    font-family: sans-serif;
+}
+
+h1{
+    text-align: center;
+    text-shadow: 7px 4px 7px rgba(0, 0, 0, 0.25);
+     font-weight: 400;
+}
+
+.container{
+    display: grid;
+    padding: 1.5rem;
+}
+
+.box{
+    min-height: 200px;
+    font-size: 4rem;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-block: 0.5rem;
+    border-radius: 8px;
+}
+
+.box-1{
+    background-color: aqua;
+}
+
+.box-2{
+background-color: blue;
+}
+
+.box-3{
+background-color: brown;
+}
+
+.box-4{
+background-color: blueviolet;
+}
+
+.box-5{
+background-color: chocolate;
+}
+
+/* for tablet veiw */
+
+@media (min-width: 600px){
+    .container{
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .box-1,.box-5{
+        grid-column-start: span 2;
+    }
+    .box-3{
+        grid-row-start: span 2;
+    }
+
+    .box{
+        min-height: 300px;
+    }
+}
+
+/* for desktop view */
+
+@media (min-width:900px){
+    .container{
+        grid-template-columns: repeat(4, 1fr);
+
+    }
+
+    .box-5,
+    .box-1 {
+        grid-column-start: span 2;
+    }
+
+    .box-3{
+        grid-row-start: span 2;
+    }
+
+    .box{
+        min-height: 350px;
+    }
+}
